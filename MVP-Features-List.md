@@ -1,0 +1,28 @@
+# MVPS
+Islandr, a Flickr clone, is a place where users can visit for Animal Crossing: New Horizons build inspiration.
+
+## 1. New account creation, log in, log out, and guest/demo login
+* Users can sign up, log in, and log out.
+* Users can use a demo log in to try the site.
+* Users can't use certain features without logging in, such as viewing photos and comments.
+* Users that log out are redirected to the landing page.
+
+## 2. Images
+* All users can view general information of the image, as well as see the comments that users of the site leave for each image.
+* The image page displays the image's owner, a description of the image, and user reviews.
+* Logged in users can see post a comment on the image, as well as delete their comments.
+
+## 5. Comments
+* Logged in users can post comments on an image’s page.
+* Logged in users can delete their own comments.
+* All users can view comments on each image.
+
+## 6. Production README
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of two features that show off technical abilities
+* Discussion of both challenges faced and the way it was solved
+* Code snippets to highlight the best code
