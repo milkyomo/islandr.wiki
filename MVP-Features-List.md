@@ -13,9 +13,9 @@ Islandr, a Flickr clone, is a place where users can visit for Animal Crossing: N
 * Logged in users can see post a comment on the image, as well as delete their comments.
 
 ## 3. Comments
+* All users can view comments on each image.
 * Logged in users can post comments on an image’s page.
 * Logged in users can delete their own comments.
-* All users can view comments on each image.
 
 ## 4. Production README
 * Brief explanation of what the app is and does.
