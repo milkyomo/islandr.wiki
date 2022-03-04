@@ -23,4 +23,4 @@ Comments
 | imageId        | integer   | references Image (image.id)|
 | comment        | text      | not null              |
 
-![islandrschema](https://user-images.githubusercontent.com/89059894/156478399-d5d98310-71ea-4be6-98b1-6ea9fdeaf54d.png)
+![islandrdb](https://user-images.githubusercontent.com/89059894/156825449-d83650f8-672c-42ac-b717-cca1a4139c3b.png)
