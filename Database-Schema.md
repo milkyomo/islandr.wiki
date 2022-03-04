@@ -5,7 +5,6 @@ Users
 | username       | varchar   | not null, unique      |
 | email          | varchar   | not null, unique      |
 | hashedPassword | varchar   | not null              |
-| email          | varchar   | not null, unique      |
 
 Images
 | column name    | data type | details               |
