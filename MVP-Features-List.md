@@ -1,6 +1,8 @@
 # MVPS
 Islandr, a Flickr clone, is a place where users can visit for Animal Crossing: New Horizons build inspiration.
 
+## Hosting on Heroku (3/4/2022)
+
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
