@@ -12,6 +12,7 @@
 ## 2. Images
 * All users can view general information of the image, as well as see the comments that users of the site leave for each image.
 * The image page displays the image's poster, a caption for the image, and user reviews.
+* Logged in users can update and delete their own images.
 
 ## 3. Comments
 * All users can view comments on each image.
@@ -20,10 +21,10 @@
 
 ## 4. Production README
 * Brief explanation of what the app is and does.
-* How to start development environment
-* Technologies used
 * Link to live site
 * Link to Wiki docs
+* Technologies used
+* How to start development environment
 * Discussion of two features that show off technical abilities
 * Discussion of both challenges faced and the way it was solved
 * Code snippets to highlight the best code
